@@ -2,7 +2,7 @@ Program Hakkında:
 
 Program girilen 3 tamsayının aritmetik ortalamasını bulmaktadır.
 
-Nasıl Çalıştırılır?
+Nasıl Çalıştırılır?:
 
 1)Seçtiğiniz 3 tamsayıyı sırasıyla giriniz.
 
